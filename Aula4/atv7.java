@@ -1,15 +1,12 @@
-import java.util.Arrays;
 
 enum NivelAtleta {
     NOVATO,
     AMADOR,
     PROFISSIONAL
 }
-
 interface Corredor {
     void correr();
 }
-
 interface Nadador {
     void nadar();
 }
@@ -17,7 +14,6 @@ interface Nadador {
 interface Ciclista {
     void pedalar();
 }
-
 abstract class Atleta {
 
     private String nome;
@@ -100,9 +96,7 @@ class NadadorProfissional extends Atleta implements Nadador {
         System.out.println("Modalidade principal: Natação");
     }
 }
-
 class Triatleta extends Atleta implements Corredor, Nadador, Ciclista {
-
     public Triatleta(String nome, int idade, NivelAtleta nivel) {
         super(nome, idade, nivel);
     }
@@ -128,7 +122,7 @@ class Triatleta extends Atleta implements Corredor, Nadador, Ciclista {
     }
 }
 
-public class Principal {
+public class atv7 {
 
     public static void main(String[] args) {
         Atleta[] atletas = new Atleta[4];
@@ -152,7 +146,7 @@ public class Principal {
         }
 
         System.out.println("\n=== EXECUÇÃO DE MODALIDADES (INTERFACES) ===");
-        
+
         System.out.println("\n-> Executando atletas através da interface Corredor:");
         for (Atleta atleta : atletas) {
             if (atleta instanceof Corredor) {
@@ -186,16 +180,13 @@ public class Principal {
             tri.pedalar();
             tri.correr();
         }
-
         System.out.println("\n=== TESTES DE VALIDAÇÃO (EXCEÇÕES) ===");
-        
         try {
             System.out.println("Tentando criar atleta com idade negativa:");
             Atleta invalido1 = new CorredorProfissional("Paulo", -5, NivelAtleta.AMADOR);
         } catch (IllegalArgumentException e) {
             System.out.println("Erro capturado: " + e.getMessage());
         }
-
         try {
             System.out.println("Tentando criar atleta com nome vazio:");
             Atleta invalido2 = new NadadorProfissional("   ", 20, NivelAtleta.NOVATO);

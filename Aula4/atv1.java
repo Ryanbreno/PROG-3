@@ -8,15 +8,14 @@ abstract class ContaBancaria {
     }
     public abstract boolean sacar(double valor);
     public abstract void depositar(double valor);
+
     public String getTitular() {
         return titular;
     }
-
     public double getSaldo() {
         return saldo;
     }
 }
-
 class ContaCorrente extends ContaBancaria {
 
     private double taxaSaque = 1.00;
@@ -47,6 +46,7 @@ class ContaPoupanca extends ContaBancaria {
     public ContaPoupanca(String titular, double saldoInicial) {
         super(titular, saldoInicial);
     }
+
     @Override
     public boolean sacar(double valor) {
         if (valor <= saldo) {
@@ -55,6 +55,7 @@ class ContaPoupanca extends ContaBancaria {
         }
         return false;
     }
+
     @Override
     public void depositar(double valor) {
         if (valor > 0) {
@@ -63,12 +64,11 @@ class ContaPoupanca extends ContaBancaria {
     }
 }
 
-public class Main {
+public class atv1 {
 
     public static void main(String[] args) {
         ContaCorrente corrente = new ContaCorrente("Ryan", 100.00);
         ContaPoupanca poupanca = new ContaPoupanca("Gustavo", 100.00);
-
         System.out.println("=== DEPÓSITOS INICIAIS ===");
         corrente.depositar(50.00);
         poupanca.depositar(50.00);

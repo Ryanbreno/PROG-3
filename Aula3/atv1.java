@@ -1,12 +1,12 @@
-public class Livro {
+public class atv1 {
     String titulo;
     String autor;
-    
-    public Livro() {
+
+    public atv1() {
         this.titulo = "Sem Título";
         this.autor = "Autor Desconhecido";
     }
-    public Livro(String titulo, String autor) {
+    public atv1(String titulo, String autor) {
         this.titulo = titulo;
         this.autor = autor;
     }
@@ -14,8 +14,8 @@ public class Livro {
         System.out.println("Título: " + titulo + " | Autor: " + autor);
     }
     public static void main(String[] args) {
-        Livro obraPadrao = new Livro();
-        Livro obraCadastrada = new Livro("Estruturas de Dados", "Ryan");
+        atv1 obraPadrao = new atv1();
+        atv1 obraCadastrada = new atv1("Estruturas de Dados", "Ryan");
         obraPadrao.exibirDados();
         obraCadastrada.exibirDados();
     }

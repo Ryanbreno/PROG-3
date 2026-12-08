@@ -2,7 +2,7 @@ import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;
 
-public class CadastroPessoa {
+public class atv7 {
     public static boolean validarNome(String nome) {
         if (nome == null) {
             return false;
@@ -21,7 +21,6 @@ public class CadastroPessoa {
         }
         return false;
     }
-
     public static void main(String[] args) {
         List<String> usuarios = new ArrayList<>();
         String[] candidatos = {"Ryan", "Gustavo", "Matheus", "Paulo"};

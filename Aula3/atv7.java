@@ -1,6 +1,7 @@
 class Produto {
     private String nome;
     private double preco;
+
     public Produto(String nome, double preco) {
         this.nome = nome;
         this.preco = preco;
@@ -11,24 +12,23 @@ class Produto {
     public double getPreco() {
         return preco;
     }
-
     @Override
     public String toString() {
         return "Nome: " + nome + " | Preço: R$ " + String.format("%.2f", preco);
     }
 }
-
 class LivroMedia extends Produto {
-
     private String autor;
 
     public LivroMedia(String nome, double preco, String autor) {
         super(nome, preco);
         this.autor = autor;
     }
+
     public String getAutor() {
         return autor;
     }
+
     @Override
     public String toString() {
         return super.toString() + " | Autor: " + autor;
@@ -37,6 +37,7 @@ class LivroMedia extends Produto {
 
 class Cd extends Produto {
     private int numeroFaixas;
+
     public Cd(String nome, double preco, int numeroFaixas) {
         super(nome, preco);
         this.numeroFaixas = numeroFaixas;
@@ -45,6 +46,7 @@ class Cd extends Produto {
     public int getNumeroFaixas() {
         return numeroFaixas;
     }
+
     @Override
     public String toString() {
         return super.toString() + " | Faixas: " + numeroFaixas;
@@ -52,7 +54,6 @@ class Cd extends Produto {
 }
 
 class Dvd extends Produto {
-
     private int duracao;
 
     public Dvd(String nome, double preco, int duracao) {
@@ -71,7 +72,6 @@ class Dvd extends Produto {
 }
 
 class Conta {
-
     private int numero;
     private String nomeTitular;
     protected double saldo;
@@ -123,10 +123,12 @@ class Conta {
 
 class ContaEspecial extends Conta {
     private double limite;
+
     public ContaEspecial(int numero, String nomeTitular, double limite) {
         super(numero, nomeTitular);
         this.limite = limite;
     }
+
     public ContaEspecial(int numero, String nomeTitular, double saldo, double limite) {
         super(numero, nomeTitular, saldo);
         this.limite = limite;
@@ -134,6 +136,7 @@ class ContaEspecial extends Conta {
     public double getLimite() {
         return limite;
     }
+
     public void setLimite(double limite) {
         this.limite = limite;
     }
@@ -146,6 +149,7 @@ class ContaEspecial extends Conta {
         }
         return false;
     }
+
     @Override
     public void imprimirTipoConta() {
         System.out.println("Conta Especial");
@@ -164,13 +168,14 @@ class ContaPoupanca extends Conta {
         double reajuste = saldoAtual * percentual;
         this.depositar(reajuste);
     }
+
     @Override
     public void imprimirTipoConta() {
         System.out.println("Conta Poupança");
     }
 }
 
-public class Principal {
+public class atv7 {
     public static void main(String[] args) {
         System.out.println("=== TESTE DA LOJA DE MÍDIAS ===");
         Produto[] estoque = new Produto[5];
@@ -179,11 +184,9 @@ public class Principal {
         estoque[2] = new Dvd("Filme de Ação", 45.00, 120);
         estoque[3] = new LivroMedia("Estrutura de Dados", 110.00, "Gustavo");
         estoque[4] = new Cd("Ao Vivo na Cidade", 35.50, 15);
-
         for (Produto item : estoque) {
             System.out.println(item);
         }
-
         System.out.println("\n=== TESTE DO SISTEMA BANCÁRIO ===");
         Conta contaComum = new Conta(101, "Matheus", 500.00);
         ContaEspecial contaEspecial = new ContaEspecial(102, "Paulo", 1000.00, 500.00);
@@ -191,7 +194,6 @@ public class Principal {
         contaComum.imprimirTipoConta();
         contaEspecial.imprimirTipoConta();
         contaPoupanca.imprimirTipoConta();
-
         contaPoupanca.reajustar(0.05);
         System.out.println("Saldo da poupança após reajuste: R$ " + contaPoupanca.getSaldo());
     }

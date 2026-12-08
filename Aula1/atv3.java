@@ -1,4 +1,4 @@
-public class Fibonacci {
+public class atv3 {
     public static void main(String[] args) {
         int n = 30;
         long primeiro = 1;

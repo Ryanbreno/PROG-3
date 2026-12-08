@@ -2,6 +2,7 @@ class Carro {
     String marca;
     String modelo;
     int ano;
+
     public void exibirInfo() {
         System.out.println("Detalhes do Veículo:");
         System.out.println("Marca: " + marca);
@@ -10,7 +11,7 @@ class Carro {
         System.out.println("-------------------------");
     }
 }
-public class TestaCarro {
+public class atv1 {
     public static void main(String[] args) {
         Carro carro1 = new Carro();
         carro1.marca = "Honda";

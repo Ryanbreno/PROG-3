@@ -1,6 +1,7 @@
-public class ContaBancaria {
+public class atv6 {
     private String numero;
-    public ContaBancaria(String numero) {
+
+    public atv6(String numero) {
         this.numero = numero;
     }
     public String getNumero() {
@@ -14,13 +15,12 @@ public class ContaBancaria {
     public boolean equals(Object obj) {
         if (this == obj) return true;
         if (obj == null || getClass() != obj.getClass()) return false;
-        ContaBancaria outra = (ContaBancaria) obj;
+        atv6 outra = (atv6) obj;
         return numero != null ? numero.equals(outra.numero) : outra.numero == null;
     }
-
     public static void main(String[] args) {
-        ContaBancaria contaUm = new ContaBancaria("12345-X");
-        ContaBancaria contaDois = new ContaBancaria("12345-X");
+        atv6 contaUm = new atv6("12345-X");
+        atv6 contaDois = new atv6("12345-X");
         System.out.println("Teste do toString():");
         System.out.println(contaUm);
         System.out.println("\nTeste do equals():");

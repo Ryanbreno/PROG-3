@@ -1,4 +1,4 @@
-public class ValidarBooleans {
+public class atv2 {
     public static void main(String[] args) {
         boolean var1 = true;
         boolean var2 = false;

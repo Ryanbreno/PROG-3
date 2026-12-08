@@ -2,7 +2,7 @@ import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;
 
-public class CadastroAlunos {
+public class atv3 {
     public static void main(String[] args) {
         List<String> turma = new ArrayList<>();
         turma.add("Ryan");
